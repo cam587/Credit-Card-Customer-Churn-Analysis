@@ -1,0 +1,8 @@
+retention_segment,customers,attrited_customers,attrition_rate,customer_share
+Priority save: high risk / high value,279,255,0.9139784946236559,0.02755011355781574
+Relationship deepening: few products,26,22,0.8461538461538461,0.0025673940949935813
+Reactivation: inactive / low activity,1011,791,0.7823936696340257,0.09983213192455812
+Engagement recovery: declining activity,671,450,0.6706408345752608,0.0662585168361805
+Digital retention: other high risk,39,23,0.5897435897435898,0.0038510911424903724
+Protect: high value / lower risk,1628,24,0.014742014742014743,0.1607583687172904
+Maintain: standard engagement,6473,62,0.009578248107523559,0.6391823837266712

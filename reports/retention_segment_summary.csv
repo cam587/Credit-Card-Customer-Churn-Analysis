@@ -1,0 +1,8 @@
+retention_segment,recommended_action,customers,observed_attrited,observed_attrition_rate,avg_risk_score,avg_transaction_amount,avg_credit_limit
+Reactivation: inactive / low activity,Low-cost reactivation message plus limited-time reward,1011,791,0.7823936696340257,0.7574195934068315,2091.8021760633037,6909.18921859545
+Engagement recovery: declining activity,Spend-category incentive tied to prior activity,671,450,0.6706408345752608,0.7083024873384447,2018.0178837555886,7485.010283159464
+Priority save: high risk / high value,Personalized save offer and priority outreach,279,255,0.9139784946236559,0.6403499567958975,7668.290322580645,15372.881720430107
+Relationship deepening: few products,Needs-based relationship review; avoid indiscriminate cross-sell,26,22,0.8461538461538461,0.6087129576149295,2385.3846153846152,4802.138461538461
+Digital retention: other high risk,Digital retention journey and preference check,39,23,0.5897435897435898,0.554687089164366,2331.3846153846152,4294.335897435898
+Maintain: standard engagement,Business-as-usual engagement; hold out from costly offers,6473,62,0.009578248107523559,0.07395323407820865,3464.177352077862,6997.6807044647
+Protect: high value / lower risk,Recognition benefits and proactive service,1628,24,0.014742014742014743,0.06724823347842714,10083.08538083538,15682.313882063881

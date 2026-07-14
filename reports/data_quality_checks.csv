@@ -1,0 +1,9 @@
+check,passed,evidence_count_or_value
+Row count is non-zero,True,10127
+CLIENTNUM is unique,True,0
+No exact duplicate rows,True,0
+Target has exactly two classes,True,2
+Credit limit is positive,True,0
+"Utilization ratio is within [0,1]",True,0
+Transaction counts are non-negative,True,0
+No model-output leakage fields retained,True,2

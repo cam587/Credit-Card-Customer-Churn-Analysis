@@ -1,0 +1,8 @@
+{
+  "champion_model": "Random Forest",
+  "oof_roc_auc": 0.986031165262663,
+  "oof_pr_auc": 0.9320168638352765,
+  "top_20pct_churn_capture": 0.9471419791026429,
+  "top_20pct_lift": 4.7343074147939115,
+  "model_use": "Portfolio risk-ranking prototype; not production-ready"
+}

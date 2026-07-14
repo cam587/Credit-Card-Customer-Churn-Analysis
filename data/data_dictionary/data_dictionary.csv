@@ -1,0 +1,33 @@
+column,source_column,data_type,description,derived,missing_values,distinct_values
+clientnum,Derived,int64,Anonymized customer identifier,True,0,10127
+attrition_flag,Attrition_Flag,str,Observed customer status in the source snapshot,False,0,2
+customer_age,Customer_Age,int64,Customer Age,False,0,45
+gender,Gender,str,Gender,False,0,2
+dependent_count,Dependent_count,int64,Dependent Count,False,0,6
+education_level,Education_Level,str,Education Level,False,0,7
+marital_status,Marital_Status,str,Marital Status,False,0,4
+income_category,Income_Category,str,Income Category,False,0,6
+card_category,Card_Category,str,Card Category,False,0,4
+months_on_book,Months_on_book,int64,Months On Book,False,0,44
+total_relationship_count,Total_Relationship_Count,int64,Total Relationship Count,False,0,6
+months_inactive_12_mon,Months_Inactive_12_mon,int64,Months Inactive 12 Mon,False,0,7
+contacts_count_12_mon,Contacts_Count_12_mon,int64,Contacts Count 12 Mon,False,0,7
+credit_limit,Credit_Limit,float64,Credit Limit,False,0,6205
+total_revolving_bal,Total_Revolving_Bal,int64,Total Revolving Bal,False,0,1974
+avg_open_to_buy,Avg_Open_To_Buy,float64,Avg Open To Buy,False,0,6813
+total_amt_chng_q4_q1,Total_Amt_Chng_Q4_Q1,float64,Total Amt Chng Q4 Q1,False,0,1158
+total_trans_amt,Total_Trans_Amt,int64,Total Trans Amt,False,0,5033
+total_trans_ct,Total_Trans_Ct,int64,Total Trans Ct,False,0,126
+total_ct_chng_q4_q1,Total_Ct_Chng_Q4_Q1,float64,Total Ct Chng Q4 Q1,False,0,830
+avg_utilization_ratio,Avg_Utilization_Ratio,float64,Avg Utilization Ratio,False,0,964
+attrited,Derived,int8,"Binary analytical target: 1 attrited, 0 existing",True,0,2
+age_band,Derived,str,Age Band,True,0,4
+inactive_band,Derived,str,Inactive Band,True,0,4
+transaction_count_band,Derived,str,Transaction Count Band,True,0,4
+utilization_band,Derived,str,Utilization Band,True,0,4
+customer_value_index,Derived,float64,"Weighted percentile index: 60% transaction amount, 40% credit limit",True,0,9649
+churn_risk_score,Derived,float64,Out-of-fold predicted attrition probability from champion model,True,0,9926
+risk_percentile,Derived,float64,Percentile rank of churn risk score,True,0,9926
+risk_tier,Derived,str,Risk grouping derived from score percentile,True,0,4
+retention_segment,Derived,str,Action-oriented risk/value segment,True,0,7
+recommended_action,Derived,str,Proposed retention treatment for the segment,True,0,7

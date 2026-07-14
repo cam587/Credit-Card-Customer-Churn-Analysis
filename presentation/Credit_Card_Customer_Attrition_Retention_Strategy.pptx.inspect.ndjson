@@ -1,0 +1,152 @@
+{"kind":"deck","id":"pr/ojp6c9","name":"Deck"}
+{"kind":"layout","layoutId":"fdb59500-bb57-4b60-8c43-3a7fa024fd61","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"a5b8c830-7c6d-4f51-ae05-bf0568eebe63","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/hjj0hc","slide":1,"title":"PORTFOLIO CASE STUDY","textShapes":7}
+{"kind":"textbox","id":"sh/hkzyxkvm","slide":1,"name":"eyebrow","text":"PORTFOLIO CASE STUDY","textPreview":"PORTFOLIO CASE STUDY","textChars":20,"textLines":1,"bbox":[52,45,420,28]}
+{"kind":"textbox","id":"sh/uhozmpcv","slide":1,"name":"title","text":"Credit Card Customer\nAttrition & Retention Strategy","textPreview":"Credit Card Customer | Attrition & Retention Strategy","textChars":51,"textLines":2,"bbox":[52,145,820,170]}
+{"kind":"textbox","id":"sh/vihgvadg","slide":1,"name":"subtitle","text":"Python · SQL · Power BI · Machine Learning","textPreview":"Python · SQL · Power BI · Machine Learning","textChars":42,"textLines":1,"bbox":[56,345,720,38]}
+{"kind":"shape","id":"sh/47qhszux","slide":1,"name":"thesis","bbox":[790,118,420,390]}
+{"kind":"textbox","id":"sh/58zy14vi","slide":1,"name":"thesis-value","text":"16.1%","textPreview":"16.1%","textChars":5,"textLines":1,"bbox":[835,175,330,90]}
+{"kind":"textbox","id":"sh/i58zqpc7","slide":1,"name":"thesis-label","text":"observed attrition rate","textPreview":"observed attrition rate","textChars":23,"textLines":1,"bbox":[835,270,330,40]}
+{"kind":"textbox","id":"sh/j6hgzudc","slide":1,"name":"thesis-copy","text":"Retention opportunity is concentrated in customers showing lower transaction activity and greater inactivity.","textPreview":"Retention opportunity is concentrated in customers showing lower transaction activity and greater inactivity.","textChars":109,"textLines":1,"bbox":[835,342,330,115]}
+{"kind":"textbox","id":"sh/kb6xgvut","slide":1,"name":"author","text":"Colin · July 2026","textPreview":"Colin · July 2026","textChars":17,"textLines":1,"bbox":[52,625,500,28]}
+{"kind":"notes","id":"nt/hjj0hc","slide":1,"text":""}
+{"kind":"slide","id":"sl/wiysr6","slide":2,"title":"CUSTOMER ATTRITION","textShapes":15}
+{"kind":"textbox","id":"sh/2tsfadgn","slide":2,"name":"kicker","text":"CUSTOMER ATTRITION","textPreview":"CUSTOMER ATTRITION","textChars":18,"textLines":1,"bbox":[48,28,500,26]}
+{"kind":"textbox","id":"sh/pwjy58zy","slide":2,"name":"slide-title","text":"The portfolio has a measurable, concentrated retention opportunity","textPreview":"The portfolio has a measurable, concentrated retention opportunity","textChars":66,"textLines":1,"bbox":[48,65,1160,62]}
+{"kind":"shape","id":"sh/ovaxcnyd","slide":2,"name":"accent-rule","bbox":[48,132,1184,3]}
+{"kind":"shape","id":"sh/fq1wzyhw","slide":2,"name":"customers","bbox":[48,175,260,150]}
+{"kind":"textbox","id":"sh/epsf6tgb","slide":2,"name":"customers-value","text":"10,127","textPreview":"10,127","textChars":6,"textLines":1,"bbox":[68,197,220,55]}
+{"kind":"textbox","id":"sh/1sjy18z2","slide":2,"name":"customers-label","text":"unique customer records","textPreview":"unique customer records","textChars":23,"textLines":1,"bbox":[68,259,220,50]}
+{"kind":"shape","id":"sh/0rax83yh","slide":2,"name":"attrited","bbox":[340,175,260,150]}
+{"kind":"textbox","id":"sh/zmlgb2x0","slide":2,"name":"attrited-value","text":"1,627","textPreview":"1,627","textChars":5,"textLines":1,"bbox":[360,197,220,55]}
+{"kind":"textbox","id":"sh/ylcfixgv","slide":2,"name":"attrited-label","text":"observed attritions","textPreview":"observed attritions","textChars":19,"textLines":1,"bbox":[360,259,220,50]}
+{"kind":"shape","id":"sh/wbm5svyx","slide":2,"name":"rate","bbox":[632,175,260,150]}
+{"kind":"textbox","id":"sh/xcv610zi","slide":2,"name":"rate-value","text":"16.1%","textPreview":"16.1%","textChars":5,"textLines":1,"bbox":[652,197,220,55]}
+{"kind":"textbox","id":"sh/a9knq5gr","slide":2,"name":"rate-label","text":"portfolio attrition rate","textPreview":"portfolio attrition rate","textChars":24,"textLines":1,"bbox":[652,259,220,50]}
+{"kind":"shape","id":"sh/vadozqhc","slide":2,"name":"capture","bbox":[924,175,308,150]}
+{"kind":"textbox","id":"sh/8725ovyl","slide":2,"name":"capture-value","text":"94.7%","textPreview":"94.7%","textChars":5,"textLines":1,"bbox":[944,197,268,55]}
+{"kind":"textbox","id":"sh/98b6x0z6","slide":2,"name":"capture-label","text":"attritions captured in highest-risk 20%","textPreview":"attritions captured in highest-risk 20%","textChars":39,"textLines":1,"bbox":[944,259,268,50]}
+{"kind":"shape","id":"sh/m5knmlgv","slide":2,"name":"answer","bbox":[48,365,1184,250]}
+{"kind":"textbox","id":"sh/n6tovqh0","slide":2,"name":"answer-head","text":"Executive answer","textPreview":"Executive answer","textChars":16,"textLines":1,"bbox":[78,394,260,34]}
+{"kind":"textbox","id":"sh/0j25kbyp","slide":2,"name":"answer-copy","text":"Prioritize behavior-triggered retention. Attrited customers completed 34.6% fewer transactions and generated 33.5% lower transaction value than existing customers. Use personalized save outreach for high-risk/high-value customers and lower-cost digital reactivation for inactive/low-activity customers.","textPreview":"Prioritize behavior-triggered retention. Attrited customers completed 34.6% fewer transactions and generated 33.5% lower transaction valu...","textChars":302,"textLines":1,"bbox":[78,445,1090,115]}
+{"kind":"textbox","id":"sh/14b6tgza","slide":2,"name":"answer-caveat","text":"Recommendations require controlled experiments; the public Kaggle snapshot does not establish causal offer effectiveness.","textPreview":"Recommendations require controlled experiments; the public Kaggle snapshot does not establish causal offer effectiveness.","textChars":121,"textLines":1,"bbox":[78,575,1090,28]}
+{"kind":"textbox","id":"sh/103mhcry","slide":2,"name":"source","text":"Source: BankChurners.csv; static cross-sectional snapshot","textPreview":"Source: BankChurners.csv; static cross-sectional snapshot","textChars":57,"textLines":1,"bbox":[48,684,980,18]}
+{"kind":"textbox","id":"sh/gzulo7qd","slide":2,"name":"page","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[1180,684,50,18]}
+{"kind":"notes","id":"nt/wiysr6","slide":2,"text":""}
+{"kind":"slide","id":"sl/t1utlv","slide":3,"title":"Attrited customers show materially weaker transaction engagement","textShapes":14}
+{"kind":"shape","id":"sh/6pgnm5wb","slide":3,"name":"kicker","bbox":[48,28,500,26]}
+{"kind":"textbox","id":"sh/ts76h0v2","slide":3,"name":"slide-title","text":"Attrited customers show materially weaker transaction engagement","textPreview":"Attrited customers show materially weaker transaction engagement","textChars":64,"textLines":1,"bbox":[48,65,1160,62]}
+{"kind":"shape","id":"sh/sry5oveh","slide":3,"name":"accent-rule","bbox":[48,132,1184,3]}
+{"kind":"shape","id":"sh/fupojad8","slide":3,"name":"chart-frame","bbox":[48,175,720,450]}
+{"kind":"textbox","id":"sh/utgnq5wn","slide":3,"name":"bar-label1","text":"Transaction count gap","textPreview":"Transaction count gap","textChars":21,"textLines":1,"bbox":[95,245,220,30]}
+{"kind":"shape","id":"sh/hwr6lkvy","slide":3,"name":"bar-bg1","bbox":[95,290,570,42]}
+{"kind":"shape","id":"sh/gvypsfet","slide":3,"name":"bar-fill1","bbox":[95,290,493,42]}
+{"kind":"textbox","id":"sh/vy5o76do","slide":3,"name":"bar-value1","text":"34.6%","textPreview":"34.6%","textChars":5,"textLines":1,"bbox":[600,294,70,30]}
+{"kind":"textbox","id":"sh/axwnelwj","slide":3,"name":"bar-label2","text":"Transaction value gap","textPreview":"Transaction value gap","textChars":21,"textLines":1,"bbox":[95,380,220,30]}
+{"kind":"shape","id":"sh/c36psf2h","slide":3,"name":"bar-bg2","bbox":[95,425,570,42]}
+{"kind":"shape","id":"sh/x4f61kjm","slide":3,"name":"bar-fill2","bbox":[95,425,477,42]}
+{"kind":"textbox","id":"sh/a147q5kb","slide":3,"name":"bar-value2","text":"33.5%","textPreview":"33.5%","textChars":5,"textLines":1,"bbox":[600,429,70,30]}
+{"kind":"textbox","id":"sh/b2xoza1w","slide":3,"name":"scale","text":"0%","textPreview":"0%","textChars":2,"textLines":1,"bbox":[95,500,50,24]}
+{"kind":"textbox","id":"sh/k76pwf2d","slide":3,"name":"scale-max","text":"40%","textPreview":"40%","textChars":3,"textLines":1,"bbox":[620,500,50,24]}
+{"kind":"shape","id":"sh/l8f65kjy","slide":3,"name":"gap1","bbox":[810,190,370,170]}
+{"kind":"textbox","id":"sh/y5o7u5k7","slide":3,"name":"gap1-val","text":"34.6%","textPreview":"34.6%","textChars":5,"textLines":1,"bbox":[845,220,300,60]}
+{"kind":"textbox","id":"sh/j6xo3a1s","slide":3,"name":"gap1-label","text":"fewer transactions","textPreview":"fewer transactions","textChars":18,"textLines":1,"bbox":[845,285,300,36]}
+{"kind":"shape","id":"sh/0bmpkv29","slide":3,"name":"gap2","bbox":[810,390,370,170]}
+{"kind":"textbox","id":"sh/1cv6t0ju","slide":3,"name":"gap2-val","text":"33.5%","textPreview":"33.5%","textChars":5,"textLines":1,"bbox":[845,420,300,60]}
+{"kind":"textbox","id":"sh/h8nmxcvi","slide":3,"name":"gap2-label","text":"lower transaction value","textPreview":"lower transaction value","textChars":23,"textLines":1,"bbox":[845,485,300,36]}
+{"kind":"textbox","id":"sh/g7e5o7ux","slide":3,"name":"note","text":"Percent lower for attrited customers vs. existing customers.","textPreview":"Percent lower for attrited customers vs. existing customers.","textChars":60,"textLines":1,"bbox":[90,575,650,25]}
+{"kind":"textbox","id":"sh/f6l4vmdc","slide":3,"name":"source","text":"Source: BankChurners.csv; static cross-sectional snapshot","textPreview":"Source: BankChurners.csv; static cross-sectional snapshot","textChars":57,"textLines":1,"bbox":[48,684,980,18]}
+{"kind":"textbox","id":"sh/u5cnmhcr","slide":3,"name":"page","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[1180,684,50,18]}
+{"kind":"notes","id":"nt/t1utlv","slide":3,"text":""}
+{"kind":"slide","id":"sl/kteek2","slide":4,"title":"Cross-validated risk tiers sharply concentrate observed attrition","textShapes":8}
+{"kind":"shape","id":"sh/ipsri5wz","slide":4,"name":"kicker","bbox":[48,28,500,26]}
+{"kind":"textbox","id":"sh/5s3atkva","slide":4,"name":"slide-title","text":"Cross-validated risk tiers sharply concentrate observed attrition","textPreview":"Cross-validated risk tiers sharply concentrate observed attrition","textChars":65,"textLines":1,"bbox":[48,65,1160,62]}
+{"kind":"shape","id":"sh/4ru9kfe5","slide":4,"name":"accent-rule","bbox":[48,132,1184,3]}
+{"kind":"shape","id":"sh/vm1snqd8","slide":4,"name":"chart-frame","bbox":[48,175,760,450]}
+{"kind":"shape","id":"sh/hojap0ve","slide":4,"name":"top20","bbox":[850,190,330,150]}
+{"kind":"textbox","id":"sh/gna9gvet","slide":4,"name":"top20-value","text":"2,026","textPreview":"2,026","textChars":5,"textLines":1,"bbox":[870,212,290,55]}
+{"kind":"textbox","id":"sh/7ih8jqdc","slide":4,"name":"top20-label","text":"customers in highest-risk 20%","textPreview":"customers in highest-risk 20%","textChars":29,"textLines":1,"bbox":[870,274,290,50]}
+{"kind":"shape","id":"sh/6h8ralwr","slide":4,"name":"lift","bbox":[850,380,330,150]}
+{"kind":"textbox","id":"sh/wvidoj61","slide":4,"name":"lift-value","text":"4.7x","textPreview":"4.7x","textChars":4,"textLines":1,"bbox":[870,402,290,55]}
+{"kind":"textbox","id":"sh/xwrehonm","slide":4,"name":"lift-label","text":"attrition concentration vs. portfolio","textPreview":"attrition concentration vs. portfolio","textChars":37,"textLines":1,"bbox":[870,464,290,50]}
+{"kind":"textbox","id":"sh/a90vm9ov","slide":4,"name":"model-note","text":"Champion: Random Forest · holdout ROC-AUC 0.984 · out-of-fold ROC-AUC 0.986","textPreview":"Champion: Random Forest · holdout ROC-AUC 0.984 · out-of-fold ROC-AUC 0.986","textChars":75,"textLines":1,"bbox":[850,560,330,55]}
+{"kind":"textbox","id":"sh/bu9wfe5g","slide":4,"name":"source","text":"Source: Cross-validated classification scores; not an out-of-time production forecast","textPreview":"Source: Cross-validated classification scores; not an out-of-time production forecast","textChars":85,"textLines":1,"bbox":[48,684,980,18]}
+{"kind":"textbox","id":"sh/o7idkz65","slide":4,"name":"page","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1180,684,50,18]}
+{"kind":"chart","id":"ch/mdcvetwj","slide":4,"name":"","chartType":"bar","bbox":[85,220,680,330]}
+{"kind":"notes","id":"nt/kteek2","slide":4,"text":""}
+{"kind":"slide","id":"sl/nxtsy4","slide":5,"title":"CUSTOMER ATTRITION","textShapes":13}
+{"kind":"textbox","id":"sh/czuxwjuh","slide":5,"name":"kicker","text":"CUSTOMER ATTRITION","textPreview":"CUSTOMER ATTRITION","textChars":18,"textLines":1,"bbox":[48,28,500,26]}
+{"kind":"textbox","id":"sh/bylgnetw","slide":5,"name":"slide-title","text":"Two audiences should anchor the initial retention test","textPreview":"Two audiences should anchor the initial retention test","textChars":54,"textLines":1,"bbox":[48,65,1160,62]}
+{"kind":"shape","id":"sh/axsfu9cb","slide":5,"name":"accent-rule","bbox":[48,132,1184,3]}
+{"kind":"shape","id":"sh/pwjyl4bq","slide":5,"name":"aud1","bbox":[48,185,560,390]}
+{"kind":"textbox","id":"sh/obaxszul","slide":5,"name":"aud1-title","text":"Priority save","textPreview":"Priority save","textChars":13,"textLines":1,"bbox":[82,220,470,40]}
+{"kind":"textbox","id":"sh/na1gjut0","slide":5,"name":"aud1-val","text":"279","textPreview":"279","textChars":3,"textLines":1,"bbox":[82,285,470,80]}
+{"kind":"textbox","id":"sh/29sfqpcf","slide":5,"name":"aud1-label","text":"high-risk / high-value customers","textPreview":"high-risk / high-value customers","textChars":32,"textLines":1,"bbox":[82,365,470,36]}
+{"kind":"textbox","id":"sh/tsnyxoba","slide":5,"name":"aud1-action","text":"Action: personalized outreach and a tailored save offer. Use high-touch treatment only where value can justify the cost.","textPreview":"Action: personalized outreach and a tailored save offer. Use high-touch treatment only where value can justify the cost.","textChars":120,"textLines":1,"bbox":[82,430,470,100]}
+{"kind":"shape","id":"sh/87eh43ap","slide":5,"name":"aud2","bbox":[672,185,560,390]}
+{"kind":"textbox","id":"sh/q9wzm1k3","slide":5,"name":"aud2-title","text":"Digital reactivation","textPreview":"Digital reactivation","textChars":20,"textLines":1,"bbox":[706,220,470,40]}
+{"kind":"textbox","id":"sh/ra5gv6lo","slide":5,"name":"aud2-val","text":"1,011","textPreview":"1,011","textChars":5,"textLines":1,"bbox":[706,285,470,80]}
+{"kind":"textbox","id":"sh/sbehob29","slide":5,"name":"aud2-label","text":"inactive / low-activity customers","textPreview":"inactive / low-activity customers","textChars":33,"textLines":1,"bbox":[706,365,470,36]}
+{"kind":"textbox","id":"sh/dcnyhg3u","slide":5,"name":"aud2-action","text":"Action: low-cost digital reminders plus a limited-time engagement reward. Escalate only after demonstrated response.","textPreview":"Action: low-cost digital reminders plus a limited-time engagement reward. Escalate only after demonstrated response.","textChars":116,"textLines":1,"bbox":[706,430,470,100]}
+{"kind":"textbox","id":"sh/ilcfi1k7","slide":5,"name":"rule","text":"Segment definitions are derived from out-of-fold risk, value percentile, inactivity, and transaction behavior.","textPreview":"Segment definitions are derived from out-of-fold risk, value percentile, inactivity, and transaction behavior.","textChars":110,"textLines":1,"bbox":[48,610,1184,30]}
+{"kind":"textbox","id":"sh/3m5gr6ls","slide":5,"name":"source","text":"Source: BankChurners.csv; static cross-sectional snapshot","textPreview":"Source: BankChurners.csv; static cross-sectional snapshot","textChars":57,"textLines":1,"bbox":[48,684,980,18]}
+{"kind":"textbox","id":"sh/47exkr2d","slide":5,"name":"page","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1180,684,50,18]}
+{"kind":"notes","id":"nt/nxtsy4","slide":5,"text":""}
+{"kind":"slide","id":"sl/vwfzi8","slide":6,"title":"CUSTOMER ATTRITION","textShapes":17}
+{"kind":"textbox","id":"sh/03i94rit","slide":6,"name":"kicker","text":"CUSTOMER ATTRITION","textPreview":"CUSTOMER ATTRITION","textChars":18,"textLines":1,"bbox":[48,28,500,26]}
+{"kind":"textbox","id":"sh/z29sbm18","slide":6,"name":"slide-title","text":"Match intervention cost to customer risk, value, and behavior","textPreview":"Match intervention cost to customer risk, value, and behavior","textChars":61,"textLines":1,"bbox":[48,65,1160,62]}
+{"kind":"shape","id":"sh/e1gr2h0n","slide":6,"name":"accent-rule","bbox":[48,132,1184,3]}
+{"kind":"shape","id":"sh/d07a9cj2","slide":6,"name":"row0","bbox":[48,175,1184,88]}
+{"kind":"textbox","id":"sh/czy90rih","slide":6,"name":"seg0","text":"HIGH RISK + HIGH VALUE","textPreview":"HIGH RISK + HIGH VALUE","textChars":22,"textLines":1,"bbox":[72,194,290,42]}
+{"kind":"textbox","id":"sh/reps7m1w","slide":6,"name":"act0","text":"Personalized save offer","textPreview":"Personalized save offer","textChars":23,"textLines":1,"bbox":[390,194,300,42]}
+{"kind":"textbox","id":"sh/qdgryh0r","slide":6,"name":"why0","text":"Priority outreach; protect relationship value","textPreview":"Priority outreach; protect relationship value","textChars":45,"textLines":1,"bbox":[710,194,470,50]}
+{"kind":"shape","id":"sh/xwbalgzm","slide":6,"name":"row1","bbox":[48,287,1184,88]}
+{"kind":"textbox","id":"sh/wv2tcbi1","slide":6,"name":"seg1","text":"INACTIVE + LOW ACTIVITY","textPreview":"INACTIVE + LOW ACTIVITY","textChars":23,"textLines":1,"bbox":[72,306,290,42]}
+{"kind":"textbox","id":"sh/a9sraxwz","slide":6,"name":"act1","text":"Digital reactivation","textPreview":"Digital reactivation","textChars":20,"textLines":1,"bbox":[390,306,300,42]}
+{"kind":"textbox","id":"sh/ba18j2xk","slide":6,"name":"why1","text":"Reminder plus limited-time reward","textPreview":"Reminder plus limited-time reward","textChars":33,"textLines":1,"bbox":[710,306,470,50]}
+{"kind":"shape","id":"sh/cbu9c7e5","slide":6,"name":"row2","bbox":[48,399,1184,88]}
+{"kind":"textbox","id":"sh/xc3qlcfq","slide":6,"name":"seg2","text":"DECLINING ACTIVITY","textPreview":"DECLINING ACTIVITY","textChars":18,"textLines":1,"bbox":[72,418,290,42]}
+{"kind":"textbox","id":"sh/2ls76xw3","slide":6,"name":"act2","text":"Engagement recovery","textPreview":"Engagement recovery","textChars":19,"textLines":1,"bbox":[390,418,300,42]}
+{"kind":"textbox","id":"sh/nm18fix8","slide":6,"name":"why2","text":"Category-specific spend incentive","textPreview":"Category-specific spend incentive","textChars":33,"textLines":1,"bbox":[710,418,470,50]}
+{"kind":"shape","id":"sh/onap8net","slide":6,"name":"row3","bbox":[48,511,1184,88]}
+{"kind":"textbox","id":"sh/pojqhsfe","slide":6,"name":"seg3","text":"LOWER RISK","textPreview":"LOWER RISK","textChars":10,"textLines":1,"bbox":[72,530,290,42]}
+{"kind":"textbox","id":"sh/mhcrihw7","slide":6,"name":"act3","text":"Maintain","textPreview":"Maintain","textChars":8,"textLines":1,"bbox":[390,530,300,42]}
+{"kind":"textbox","id":"sh/7i58rmxs","slide":6,"name":"why3","text":"Avoid costly incentives; preserve control pool","textPreview":"Avoid costly incentives; preserve control pool","textChars":46,"textLines":1,"bbox":[710,530,470,50]}
+{"kind":"textbox","id":"sh/3mxojed4","slide":6,"name":"strategy-note","text":"Do not operationalize demographic targeting without compliance and fair-lending review.","textPreview":"Do not operationalize demographic targeting without compliance and fair-lending review.","textChars":87,"textLines":1,"bbox":[48,635,1184,28]}
+{"kind":"textbox","id":"sh/ilona9cj","slide":6,"name":"source","text":"Source: BankChurners.csv; static cross-sectional snapshot","textPreview":"Source: BankChurners.csv; static cross-sectional snapshot","textChars":57,"textLines":1,"bbox":[48,684,980,18]}
+{"kind":"textbox","id":"sh/5of6lova","slide":6,"name":"page","text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[1180,684,50,18]}
+{"kind":"notes","id":"nt/vwfzi8","slide":6,"text":""}
+{"kind":"slide","id":"sl/cxgul8","slide":7,"title":"CUSTOMER ATTRITION","textShapes":18}
+{"kind":"textbox","id":"sh/f6hgre1c","slide":7,"name":"kicker","text":"CUSTOMER ATTRITION","textPreview":"CUSTOMER ATTRITION","textChars":18,"textLines":1,"bbox":[48,28,500,26]}
+{"kind":"textbox","id":"sh/grqhkjix","slide":7,"name":"slide-title","text":"Prove incremental retention before scaling the program","textPreview":"Prove incremental retention before scaling the program","textChars":54,"textLines":1,"bbox":[48,65,1160,62]}
+{"kind":"shape","id":"sh/1szytoji","slide":7,"name":"accent-rule","bbox":[48,132,1184,3]}
+{"kind":"shape","id":"sh/2t8zmt03","slide":7,"name":"step0","bbox":[48,195,260,260]}
+{"kind":"textbox","id":"sh/3uhgvy1o","slide":7,"name":"num0","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[72,220,70,38]}
+{"kind":"textbox","id":"sh/ovaho3i9","slide":7,"name":"st0","text":"Define","textPreview":"Define","textChars":6,"textLines":1,"bbox":[72,275,210,38]}
+{"kind":"textbox","id":"sh/pwjyx8ju","slide":7,"name":"sd0","text":"Lock eligible audience, treatment, and contact guardrails","textPreview":"Lock eligible audience, treatment, and contact guardrails","textChars":57,"textLines":1,"bbox":[72,330,210,90]}
+{"kind":"shape","id":"sh/qxszqd0f","slide":7,"name":"step1","bbox":[344,195,260,260]}
+{"kind":"textbox","id":"sh/by1gzy1k","slide":7,"name":"num1","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[368,220,70,38]}
+{"kind":"textbox","id":"sh/n29cfm94","slide":7,"name":"st1","text":"Randomize","textPreview":"Randomize","textChars":9,"textLines":1,"bbox":[368,275,210,38]}
+{"kind":"textbox","id":"sh/m10b6hsj","slide":7,"name":"sd1","text":"Assign treatment and holdout within each priority segment","textPreview":"Assign treatment and holdout within each priority segment","textChars":57,"textLines":1,"bbox":[368,330,210,90]}
+{"kind":"shape","id":"sh/9oruhwra","slide":7,"name":"step2","bbox":[640,195,260,260]}
+{"kind":"textbox","id":"sh/8nit8rap","slide":7,"name":"num2","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[664,220,70,38]}
+{"kind":"textbox","id":"sh/zy9cb298","slide":7,"name":"st2","text":"Measure","textPreview":"Measure","textChars":7,"textLines":1,"bbox":[664,275,210,38]}
+{"kind":"textbox","id":"sh/yx0b2xsn","slide":7,"name":"sd2","text":"Track retention, reactivation, spend, cost, complaints, opt-outs","textPreview":"Track retention, reactivation, spend, cost, complaints, opt-outs","textChars":64,"textLines":1,"bbox":[664,330,210,90]}
+{"kind":"shape","id":"sh/l0rudcre","slide":7,"name":"step3","bbox":[936,195,260,260]}
+{"kind":"textbox","id":"sh/0zit47at","slide":7,"name":"num3","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[960,220,70,38]}
+{"kind":"textbox","id":"sh/jutcn69c","slide":7,"name":"st3","text":"Scale","textPreview":"Scale","textChars":5,"textLines":1,"bbox":[960,275,210,38]}
+{"kind":"textbox","id":"sh/itkve1sr","slide":7,"name":"sd3","text":"Expand only where incremental value exceeds treatment cost","textPreview":"Expand only where incremental value exceeds treatment cost","textChars":58,"textLines":1,"bbox":[960,330,210,90]}
+{"kind":"shape","id":"sh/upofm5cz","slide":7,"name":"guard","bbox":[48,500,1184,115]}
+{"kind":"textbox","id":"sh/fqxwfatk","slide":7,"name":"guard-head","text":"Guardrails","textPreview":"Guardrails","textChars":10,"textLines":1,"bbox":[75,525,170,30]}
+{"kind":"textbox","id":"sh/gr6xofu5","slide":7,"name":"guard-copy","text":"Customer contact preferences · complaint and opt-out rates · fairness review · cost per retained customer · model drift and calibration","textPreview":"Customer contact preferences · complaint and opt-out rates · fairness review · cost per retained customer · model drift and calibration","textChars":135,"textLines":1,"bbox":[255,522,920,62]}
+{"kind":"textbox","id":"sh/hsfehkbq","slide":7,"name":"source","text":"Source: BankChurners.csv; static cross-sectional snapshot","textPreview":"Source: BankChurners.csv; static cross-sectional snapshot","textChars":57,"textLines":1,"bbox":[48,684,980,18]}
+{"kind":"textbox","id":"sh/2dofq5cb","slide":7,"name":"page","text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1180,684,50,18]}
+{"kind":"notes","id":"nt/cxgul8","slide":7,"text":""}
+{"kind":"slide","id":"sl/7663ns","slide":8,"title":"RECOMMENDATION","textShapes":5}
+{"kind":"textbox","id":"sh/9svatovi","slide":8,"name":"close-kicker","text":"RECOMMENDATION","textPreview":"RECOMMENDATION","textChars":14,"textLines":1,"bbox":[52,48,300,28]}
+{"kind":"textbox","id":"sh/mp4rytwr","slide":8,"name":"close-title","text":"Start narrow, test rigorously,\nand scale only proven value.","textPreview":"Start narrow, test rigorously, | and scale only proven value.","textChars":59,"textLines":2,"bbox":[52,150,930,150]}
+{"kind":"textbox","id":"sh/nqdsredc","slide":8,"name":"close-copy","text":"Use the 279 high-risk/high-value and 1,011 inactive/low-activity audiences as the first retention test. Rebuild with temporal data before production scoring.","textPreview":"Use the 279 high-risk/high-value and 1,011 inactive/low-activity audiences as the first retention test. Rebuild with temporal data before...","textChars":157,"textLines":1,"bbox":[56,345,900,90]}
+{"kind":"textbox","id":"sh/wf6t43et","slide":8,"name":"close-metrics","text":"16.1% baseline  ·  94.7% capture  ·  4.7x lift","textPreview":"16.1% baseline  ·  94.7% capture  ·  4.7x lift","textChars":46,"textLines":1,"bbox":[56,505,900,48]}
+{"kind":"textbox","id":"sh/xgfax8ve","slide":8,"name":"close-foot","text":"Public Kaggle portfolio case study · Python · SQLite · Power BI","textPreview":"Public Kaggle portfolio case study · Python · SQLite · Power BI","textChars":63,"textLines":1,"bbox":[56,650,900,24]}
+{"kind":"notes","id":"nt/7663ns","slide":8,"text":""}

@@ -1,0 +1,21 @@
+{
+  "total_customers": 10127,
+  "attrited_customers": 1627,
+  "existing_customers": 8500,
+  "attrition_rate": 0.1606596227905599,
+  "attrited_avg_transaction_count": 44.93362015980332,
+  "existing_avg_transaction_count": 68.67258823529411,
+  "transaction_count_gap_pct": 0.3456833168156346,
+  "attrited_avg_transaction_amount": 3095.025814382299,
+  "existing_avg_transaction_amount": 4654.655882352941,
+  "transaction_amount_gap_pct": 0.3350688230001323,
+  "attrited_avg_inactive_months": 2.693300553165335,
+  "existing_avg_inactive_months": 2.273764705882353,
+  "top_20pct_risk_customers": 2026,
+  "top_20pct_observed_attrition_rate": 0.7606120434353406,
+  "top_20pct_churn_capture": 0.9471419791026429,
+  "top_20pct_lift": 4.7343074147939115,
+  "high_value_top_20pct_risk_customers": 279,
+  "oof_roc_auc": 0.986031165262663,
+  "oof_pr_auc": 0.9320168638352765
+}

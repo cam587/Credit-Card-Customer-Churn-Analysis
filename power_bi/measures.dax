@@ -1,0 +1,52 @@
+-- Create a dedicated Measures table in Power BI, then add these measures.
+
+Total Customers = DISTINCTCOUNT(customer_churn_powerbi[clientnum])
+
+Observed Attrited Customers =
+CALCULATE([Total Customers], customer_churn_powerbi[attrited] = 1)
+
+Observed Existing Customers = [Total Customers] - [Observed Attrited Customers]
+
+Observed Attrition Rate =
+DIVIDE([Observed Attrited Customers], [Total Customers])
+
+Average Transaction Count = AVERAGE(customer_churn_powerbi[total_trans_ct])
+
+Average Transaction Amount = AVERAGE(customer_churn_powerbi[total_trans_amt])
+
+Average Credit Limit = AVERAGE(customer_churn_powerbi[credit_limit])
+
+Average Inactive Months = AVERAGE(customer_churn_powerbi[months_inactive_12_mon])
+
+Average Risk Score = AVERAGE(customer_churn_powerbi[churn_risk_score])
+
+High-Risk Customers =
+CALCULATE([Total Customers], customer_churn_powerbi[risk_percentile] > 0.80)
+
+High-Risk Observed Attritions =
+CALCULATE([Observed Attrited Customers], customer_churn_powerbi[risk_percentile] > 0.80)
+
+High-Risk Attrition Capture =
+DIVIDE([High-Risk Observed Attritions], [Observed Attrited Customers])
+
+High-Risk Observed Attrition Rate =
+CALCULATE([Observed Attrition Rate], customer_churn_powerbi[risk_percentile] > 0.80)
+
+High-Risk Lift =
+DIVIDE([High-Risk Observed Attrition Rate], [Observed Attrition Rate])
+
+High-Value High-Risk Customers =
+CALCULATE(
+    [Total Customers],
+    customer_churn_powerbi[risk_percentile] > 0.80,
+    customer_churn_powerbi[customer_value_index] >= 0.70
+)
+
+Selected Segment Customers = [Total Customers]
+
+Selected Segment Share =
+DIVIDE([Selected Segment Customers], CALCULATE([Total Customers], ALL(customer_churn_powerbi[retention_segment])))
+
+Attrition Rate Benchmark =
+CALCULATE([Observed Attrition Rate], ALL(customer_churn_powerbi))
+

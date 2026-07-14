@@ -1,0 +1,15 @@
+{
+  "name": "Credit Card Retention",
+  "dataColors": ["#16324F", "#2F80ED", "#F2994A", "#C0392B", "#5DADE2", "#7F8C8D"],
+  "background": "#FFFFFF",
+  "foreground": "#17202A",
+  "tableAccent": "#2F80ED",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{"fontFamily": "Segoe UI", "fontSize": 14, "color": {"solid": {"color": "#17202A"}}}],
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}]
+      }
+    }
+  }
+}
